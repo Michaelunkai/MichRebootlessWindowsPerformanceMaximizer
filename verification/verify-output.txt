@@ -1,0 +1,76 @@
+query=0 run=0 ended=True
+before=memoryLoad=65% availRAM=32.66 GB processes=264 temp=73.56 MB tempEntries=1655 cFree=1.64 TB
+after=memoryLoad=64% availRAM=33.02 GB processes=265 temp=68.44 MB tempEntries=1634 cFree=1.64 TB
+delta=memoryLoadDelta=-1% availRAMDelta=+369.7 MB processDelta=+1 tempSizeDelta=-5.12 MB cFreeDelta=-225.85 MB
+START 2026-06-04 16:47:22.836
+2026-06-04 16:47:23.170 BEFORE memory-free-mb=33316 memory-total-mb=95859.7 processes=272
+2026-06-04 16:47:23.179 STEP deep native memory trim, standby purge, low-priority purge, pressure flush
+2026-06-04 16:47:24.285 trim-ok=256 trim-skip=14
+2026-06-04 16:47:24.439 memory-list-0-status=0
+2026-06-04 16:47:24.640 memory-list-1-status=0
+2026-06-04 16:47:24.879 memory-list-2-status=0
+2026-06-04 16:47:24.951 memory-list-3-status=0
+2026-06-04 16:47:27.168 memory-list-4-status=0
+2026-06-04 16:47:27.170 memory-list-5-status=0
+2026-06-04 16:47:27.188 file-cache-trim=True
+2026-06-04 16:47:27.430 pressure-flush-touched-mb=8128
+2026-06-04 16:47:27.625 trim-ok=257 trim-skip=14
+2026-06-04 16:47:27.646 memory-list-4-status=0
+2026-06-04 16:47:27.647 memory-list-5-status=0
+2026-06-04 16:47:27.647 DONE deep native memory trim, standby purge, low-priority purge, pressure flush
+2026-06-04 16:47:27.648 STEP managed garbage collection double sweep
+2026-06-04 16:47:27.764 DONE managed garbage collection double sweep
+2026-06-04 16:47:27.768 STEP DNS resolver and DNS client cache hard flush
+2026-06-04 16:47:29.755 OK C:\Windows\System32\ipconfig.exe 0 /flushdns
+2026-06-04 16:47:31.512 OK Clear-DnsClientCache
+2026-06-04 16:47:31.513 DONE DNS resolver and DNS client cache hard flush
+2026-06-04 16:47:31.513 STEP NetBIOS cache refresh and re-register
+2026-06-04 16:47:31.568 OK C:\Windows\System32\nbtstat.exe 0 -R
+2026-06-04 16:47:31.617 OK C:\Windows\System32\nbtstat.exe 0 -RR
+2026-06-04 16:47:31.618 DONE NetBIOS cache refresh and re-register
+2026-06-04 16:47:31.619 STEP ARP and IP route/destination cache refresh
+2026-06-04 16:47:31.677 OK C:\Windows\System32\arp.exe 0 -d *
+2026-06-04 16:47:31.983 OK C:\Windows\System32\netsh.exe 0 interface ip delete destinationcache
+2026-06-04 16:47:32.083 OK C:\Windows\System32\netsh.exe 0 interface ipv6 delete destinationcache
+2026-06-04 16:47:32.084 DONE ARP and IP route/destination cache refresh
+2026-06-04 16:47:32.084 STEP WinHTTP and proxy state touch
+2026-06-04 16:47:32.176 OK C:\Windows\System32\netsh.exe 0 winhttp show proxy
+2026-06-04 16:47:32.177 DONE WinHTTP and proxy state touch
+2026-06-04 16:47:32.178 STEP environment, policy, shell, app-model broadcast refresh
+2026-06-04 16:47:45.339 OK C:\Windows\System32\rundll32.exe 0 user32.dll,UpdatePerUserSystemParameters
+2026-06-04 16:47:45.894 OK shell com refresh
+2026-06-04 16:47:45.895 DONE environment, policy, shell, app-model broadcast refresh
+2026-06-04 16:47:45.895 STEP graphics driver/compositor nudge
+2026-06-04 16:47:46.635 OK sent Win+Ctrl+Shift+B
+2026-06-04 16:47:46.635 DONE graphics driver/compositor nudge
+2026-06-04 16:47:46.636 STEP Explorer icon thumbnail jump-list cache cleanup
+2026-06-04 16:47:46.728 shell-cache-deleted=30 shell-cache-skipped=0 shell-cache-bytes=5258264
+2026-06-04 16:47:46.729 DONE Explorer icon thumbnail jump-list cache cleanup
+2026-06-04 16:47:46.730 STEP WER DeliveryOptimization DirectX shader stale queues cleanup
+2026-06-04 16:47:46.750 system-cache-deleted=0 system-cache-skipped=0 system-cache-bytes=0
+2026-06-04 16:47:46.751 DONE WER DeliveryOptimization DirectX shader stale queues cleanup
+2026-06-04 16:47:46.752 STEP browser GPU shader code caches aggressive stale cleanup without closing browsers
+2026-06-04 16:47:48.520 browser-cache-deleted=15 browser-cache-skipped=0 browser-cache-bytes=648640
+2026-06-04 16:47:48.521 DONE browser GPU shader code caches aggressive stale cleanup without closing browsers
+2026-06-04 16:47:48.521 STEP temp cleanup bounded unlocked top-level trees
+2026-06-04 16:47:48.589 temp-deleted=11 temp-skipped=7 temp-file-bytes=41376026
+2026-06-04 16:47:48.589 DONE temp cleanup bounded unlocked top-level trees
+2026-06-04 16:47:48.590 STEP enable Ultimate Performance power mode immediately
+2026-06-04 16:47:49.042 OK C:\Windows\System32\powercfg.exe 0 /setactive 74406554-f2fe-46a9-a6f8-e6f47ce43067
+2026-06-04 16:47:49.089 OK C:\Windows\System32\powercfg.exe 0 /setacvalueindex scheme_current sub_processor PROCTHROTTLEMIN 100
+2026-06-04 16:47:49.136 OK C:\Windows\System32\powercfg.exe 0 /setacvalueindex scheme_current sub_processor PROCTHROTTLEMAX 100
+2026-06-04 16:47:49.180 OK C:\Windows\System32\powercfg.exe 0 /setacvalueindex scheme_current sub_processor PERFINCPOL 2
+2026-06-04 16:47:49.225 OK C:\Windows\System32\powercfg.exe 0 /setacvalueindex scheme_current sub_disk DISKIDLE 0
+2026-06-04 16:47:49.485 OK C:\Windows\System32\powercfg.exe 0 /setactive scheme_current
+2026-06-04 16:47:49.538 OK C:\Windows\System32\powercfg.exe 0 /getactivescheme
+2026-06-04 16:47:49.539 DONE enable Ultimate Performance power mode immediately
+2026-06-04 16:47:49.539 STEP active power scheme touch
+2026-06-04 16:47:49.587 OK C:\Windows\System32\powercfg.exe 0 /getactivescheme
+2026-06-04 16:47:49.588 DONE active power scheme touch
+2026-06-04 16:47:49.588 STEP final trim after cleanup
+2026-06-04 16:47:50.050 trim-ok=254 trim-skip=14
+2026-06-04 16:47:50.065 file-cache-trim=True
+2026-06-04 16:47:50.066 DONE final trim after cleanup
+2026-06-04 16:47:50.123 AFTER memory-free-mb=33670.3 memory-total-mb=95859.7 processes=268
+2026-06-04 16:47:50.124 END 2026-06-04 16:47:50.124
+
